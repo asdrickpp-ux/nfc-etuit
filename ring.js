@@ -36,8 +36,6 @@
   });
   const content=document.querySelector('.calling-content');
   if(content){
-    const status=document.createElement('div');status.className='android-call-status';status.innerHTML='<span id="callStatusTime"></span><span>◖ &nbsp;▮▮ &nbsp; Wi-Fi &nbsp; <b>77</b></span>';content.prepend(status);
-    const updateStatus=()=>{const el=document.getElementById('callStatusTime');if(el)el.textContent=new Date().toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'})};updateStatus();setInterval(updateStatus,10000);
     const actions=document.querySelector('.call-actions');
     if(actions){
       const keypad=document.createElement('button');keypad.id='callKeypadButton';keypad.className='action-circle';keypad.innerHTML='⠿<small>Clavier</small>';

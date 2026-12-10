@@ -6,6 +6,7 @@
 - Console magicien avec sélection de carte parmi les 52 cartes, choix manuel, mode automatique sans doublon, réglages d’identité, numéro, voix et suspense.
 - Le contact **Prediction** est cliquable. Il affiche le numéro **06 23 67 93 48** et lance l'appel simulé. Trois sonneries retentissent ; le robot décroche juste après et commence par « Bonjour. Je vous attendais. » Aucun numéro n'est réellement composé et ton téléphone ne recevra pas d'appel. La synthèse vocale utilise les voix françaises installées sur le téléphone ; la voix disponible dépend du navigateur et du système.
 - L'écran pendant l'appel reprend aussi la disposition de ta capture : numéro au centre, pays, quatre commandes en bas et large bouton rouge.
+- Sur téléphone, les faux indicateurs d'heure, de batterie et de réseau dans l'interface ont été retirés. L'application occupe la hauteur disponible et garde seulement les vrais indicateurs système du téléphone.
 - Démo PWA installable et mise en cache des fichiers.
 
 ## Tester
