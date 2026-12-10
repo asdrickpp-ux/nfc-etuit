@@ -123,3 +123,14 @@
  body.magician-open #magician.magician-screen.active{display:block!important;position:fixed!important;inset:0!important;width:100vw!important;height:100dvh!important;min-height:0!important;max-height:100dvh!important;overflow-x:hidden!important;overflow-y:auto!important;overscroll-behavior-y:contain!important;touch-action:pan-y!important;-webkit-overflow-scrolling:touch!important;scrollbar-width:thin;padding-top:calc(54px + env(safe-area-inset-top,0px))!important;padding-bottom:calc(42px + env(safe-area-inset-bottom,0px))!important}
  body.magician-open #magician .console-grid,body.magician-open #magician .card-panel,body.magician-open #magician .settings{overflow:visible!important}
 }
+
+/* Barre d’appel fidèle à l’écran Android : quatre boutons et combiné rouge. */
+.call-overlay .call-actions{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;align-items:start!important;justify-content:stretch!important;justify-items:center!important;gap:4px!important;width:100%!important;max-width:440px!important;margin:0 auto 34px!important}
+.call-overlay .call-action{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:flex-start!important;width:100%!important;min-width:0!important;gap:0!important}
+.call-overlay .action-circle{order:0!important;width:clamp(58px,18vw,82px)!important;height:clamp(58px,18vw,82px)!important;margin:0 auto!important}
+.call-overlay .call-action>span{order:1!important;display:block!important;position:static!important;width:100%!important;max-width:78px!important;margin:10px auto 0!important;font-size:clamp(10px,2.9vw,15px)!important;line-height:1.18!important;text-align:center!important;overflow-wrap:anywhere!important}
+.call-overlay .call-controls-panel{padding-top:24px!important}
+.call-overlay .hangup span{display:grid!important;place-items:center!important;width:100%!important;height:100%!important;transform:none!important}
+.call-overlay .hangup span svg{display:block!important;width:36px!important;height:36px!important;fill:#111216!important;transform:rotate(135deg)!important}
+.call-overlay.finished .hangup span svg{fill:#fff!important}
+@media(max-height:700px){.call-overlay .call-actions{margin-bottom:20px!important}.call-overlay .call-controls-panel{padding-top:16px!important}}
