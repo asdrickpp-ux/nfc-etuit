@@ -43,3 +43,32 @@
 .call-overlay.finished .hangup{background:#424348!important;color:#fff!important}
 .call-overlay.finished .call-controls-panel{padding-bottom:calc(18px + env(safe-area-inset-bottom,0px))}
 @media(max-height:700px){.android-call-top{margin-top:5vh}.call-overlay .contact-orb.large{width:clamp(140px,30vh,220px)!important;height:clamp(140px,30vh,220px)!important;margin-top:4vh!important}.call-overlay .contact-orb.large span{font-size:clamp(75px,20vh,125px)!important}.call-overlay .call-actions{margin-bottom:20px!important}.call-overlay .call-controls-panel{padding-top:16px}}
+
+/* Full-width alignment and a smaller contact portrait, per the latest reference. */
+.call-overlay{align-items:stretch!important;justify-content:stretch!important}
+.call-overlay .calling-content{width:100vw!important;max-width:none!important;height:100dvh!important;margin:0!important;padding-left:0!important;padding-right:0!important}
+.call-overlay .android-call-top,.call-overlay h2,.call-overlay .overlay-number{width:100%;box-sizing:border-box}
+.call-overlay h2,.call-overlay .overlay-number{text-align:center!important}
+.call-overlay .contact-orb.large{width:clamp(150px,38vw,300px)!important;height:clamp(150px,38vw,300px)!important;margin-left:auto!important;margin-right:auto!important}
+.call-overlay .contact-orb.large span{font-size:clamp(82px,23vw,165px)!important}
+.call-overlay .call-controls-panel{width:100%!important;margin-left:0!important;margin-right:0!important}
+@media(max-height:700px){.call-overlay .contact-orb.large{width:clamp(125px,27vh,190px)!important;height:clamp(125px,27vh,190px)!important}.call-overlay .contact-orb.large span{font-size:clamp(68px,18vh,115px)!important}}
+
+/* Keep the complete magician console inside narrow phone viewports. */
+@media(max-width:720px){
+ html.magician-open,body.magician-open{width:100%;max-width:100%;overflow-x:hidden!important}
+ body.magician-open .app-shell,body.magician-open main,body.magician-open .magician-screen{width:100%;max-width:100%;min-width:0;box-sizing:border-box}
+ body.magician-open .app-shell{padding-left:0;padding-right:0}
+ body.magician-open .magician-screen{padding-left:12px;padding-right:12px;overflow-x:hidden!important}
+ .magician-screen *{min-width:0}
+ .magician-screen .panel-heading,.magician-screen .console-grid,.magician-screen .history-panel{width:100%;max-width:100%;min-width:0}
+ .magician-screen .console-grid{grid-template-columns:minmax(0,1fr)!important}
+ .magician-screen .card-panel{width:100%;max-width:100%;min-width:0;padding-left:12px;padding-right:12px}
+ .magician-screen .card-grid{width:100%;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+ .magician-screen .mini-card{width:100%;min-width:0;height:30px;font-size:10px;padding:0}
+ .magician-screen input:not([type=range]),.magician-screen select,.magician-screen textarea{width:100%;max-width:100%;min-width:0}
+ .magician-screen .mode-row{width:100%;min-width:0}
+ .magician-screen .mode{min-width:0;padding-left:2px;padding-right:2px;font-size:9px}
+ .magician-screen .picker-row{width:100%;min-width:0}
+ .magician-screen .history-list{width:100%;min-width:0;overflow-wrap:anywhere}
+}
