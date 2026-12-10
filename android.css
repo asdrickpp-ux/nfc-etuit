@@ -96,3 +96,21 @@
 .revealed-card .card-shimmer{display:none!important}
 .call-overlay.card-revealing .calling-content>*:not(#revealedCard){visibility:hidden!important}
 @media(prefers-reduced-motion:reduce){.revealed-card.formed img{transition:none!important}}
+
+/* Centrage net du nom, du numéro et des commandes d'appel. */
+.call-overlay .calling-content{align-items:center!important}
+.call-overlay h2{width:100%!important;max-width:100%!important;margin:18px 0 0!important;padding:0 16px!important;box-sizing:border-box!important;text-align:center!important;left:auto!important;right:auto!important}
+.call-overlay .overlay-number{width:100%!important;max-width:100%!important;margin:15px 0 0!important;padding:0 12px!important;box-sizing:border-box!important;text-align:center!important;left:auto!important;right:auto!important}
+.call-overlay .overlay-number strong{display:inline-block;max-width:100%;text-align:center}
+.call-overlay .call-controls-panel{align-items:center!important;padding-left:16px!important;padding-right:16px!important}
+.call-overlay .call-actions{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:start!important;justify-content:center!important;justify-items:center!important;gap:12px!important;width:min(100%,300px)!important;margin:0 auto 30px!important}
+.call-overlay .call-action{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:flex-start!important;min-width:0!important;width:100%!important;text-align:center!important}
+.call-overlay .action-circle{display:grid!important;place-items:center!important;flex:none!important;width:clamp(64px,18vw,82px)!important;height:clamp(64px,18vw,82px)!important;padding:0!important;overflow:hidden!important;font-size:0!important;line-height:1!important}
+.call-overlay .action-circle svg{display:block!important;width:30px!important;height:30px!important;max-width:55%!important;max-height:55%!important;fill:currentColor!important}
+.call-overlay .call-action>span{display:block!important;width:100%!important;max-width:92px!important;margin:10px auto 0!important;color:#dedee3!important;font-size:clamp(12px,3.2vw,15px)!important;font-weight:400!important;line-height:1.2!important;white-space:normal!important;overflow-wrap:anywhere!important;text-align:center!important}
+.call-overlay .call-actions .action-circle small{display:none!important}
+@media(max-width:380px){.call-overlay .call-actions{gap:4px!important}.call-overlay .call-action>span{font-size:12px!important}}
+
+.suggestion[data-call-prediction],#predictionSearchResult,#spectatorContact{cursor:pointer}
+.suggestion[data-call-prediction]:active,#predictionSearchResult:active,#spectatorContact:active{filter:brightness(1.16)}
+.android-call:disabled{opacity:.42;filter:saturate(.45);cursor:default}
